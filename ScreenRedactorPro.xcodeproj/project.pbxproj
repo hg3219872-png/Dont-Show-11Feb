@@ -1,0 +1,376 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2E74FAF08C75C6DF22F5D51D /* MenuBarManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C46C9D0FED0FD84CFD6274B8 /* MenuBarManager.swift */; };
+		53B081B84E9C7E14F5DAAFEA /* AppRelauncher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79E4529DB89B9F13CA03EC02 /* AppRelauncher.swift */; };
+		5EBBB9383701C834CA763A0A /* ScreenRecordingPermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BE2B481122123ED9DD1C91D /* ScreenRecordingPermissionManager.swift */; };
+		5EE8E47DD97893B8FC29FC8C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F070583A8C0BB6B361E9DBBD /* AppDelegate.swift */; };
+		6EBA648AE7E76B256E1FEC66 /* FaviconManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3469EF6EA5D90106F99F8F /* FaviconManager.swift */; };
+		75F84EF5A3C92CD99312D041 /* MainContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 337DCF7A02DC179A2C0E490E /* MainContentView.swift */; };
+		7A53D184D71BAF7C1770512F /* BrowserTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB6319FF66EE631789C2E91B /* BrowserTab.swift */; };
+		87ED3AE48C558587CC4FED7D /* TrackedWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7A69859BCC2EFB782041397 /* TrackedWindow.swift */; };
+		8C034362CB58F5534B390EE5 /* WindowManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2116970D70C90A5629F4411 /* WindowManager.swift */; };
+		C4F882D68AC27E0BCCCF63A1 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07B734714080C6785DDAE0B7 /* main.swift */; };
+		F92861D05059685107B40D7C /* AccessibilityPermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1B9B49C44319251DFB62CE4 /* AccessibilityPermissionManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		07B734714080C6785DDAE0B7 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		337DCF7A02DC179A2C0E490E /* MainContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainContentView.swift; sourceTree = "<group>"; };
+		5942572BC89C4CBBAF1D03AB /* ScreenRedactorPro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScreenRedactorPro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		79E4529DB89B9F13CA03EC02 /* AppRelauncher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRelauncher.swift; sourceTree = "<group>"; };
+		8A3469EF6EA5D90106F99F8F /* FaviconManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaviconManager.swift; sourceTree = "<group>"; };
+		8BE2B481122123ED9DD1C91D /* ScreenRecordingPermissionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenRecordingPermissionManager.swift; sourceTree = "<group>"; };
+		C2116970D70C90A5629F4411 /* WindowManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowManager.swift; sourceTree = "<group>"; };
+		C46C9D0FED0FD84CFD6274B8 /* MenuBarManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarManager.swift; sourceTree = "<group>"; };
+		CB6319FF66EE631789C2E91B /* BrowserTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserTab.swift; sourceTree = "<group>"; };
+		E1B9B49C44319251DFB62CE4 /* AccessibilityPermissionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityPermissionManager.swift; sourceTree = "<group>"; };
+		E7A69859BCC2EFB782041397 /* TrackedWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackedWindow.swift; sourceTree = "<group>"; };
+		F070583A8C0BB6B361E9DBBD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FD07C9F44710D7E804991246 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		134D7890F60AFE0E91919BBE /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				5BF116B830D610F55EB6D20B /* ScreenRedactorPro */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		19513A0AB0FE4AD128AFC919 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5942572BC89C4CBBAF1D03AB /* ScreenRedactorPro.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		206A155A8DAC99FE2D46F52D /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				E1B9B49C44319251DFB62CE4 /* AccessibilityPermissionManager.swift */,
+				79E4529DB89B9F13CA03EC02 /* AppRelauncher.swift */,
+				8A3469EF6EA5D90106F99F8F /* FaviconManager.swift */,
+				C46C9D0FED0FD84CFD6274B8 /* MenuBarManager.swift */,
+				8BE2B481122123ED9DD1C91D /* ScreenRecordingPermissionManager.swift */,
+				C2116970D70C90A5629F4411 /* WindowManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		5BF116B830D610F55EB6D20B /* ScreenRedactorPro */ = {
+			isa = PBXGroup;
+			children = (
+				FD07C9F44710D7E804991246 /* Info.plist */,
+				6CF66DA381AC0C14564D1155 /* App */,
+				206A155A8DAC99FE2D46F52D /* Managers */,
+				815361385024BEA3FBAC0959 /* Models */,
+				C7CF7A937EB4FE8E229D7FF9 /* Views */,
+			);
+			path = ScreenRedactorPro;
+			sourceTree = "<group>";
+		};
+		6CF66DA381AC0C14564D1155 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F070583A8C0BB6B361E9DBBD /* AppDelegate.swift */,
+				07B734714080C6785DDAE0B7 /* main.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		815361385024BEA3FBAC0959 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CB6319FF66EE631789C2E91B /* BrowserTab.swift */,
+				E7A69859BCC2EFB782041397 /* TrackedWindow.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A1E50F0F80CE13503A30A504 = {
+			isa = PBXGroup;
+			children = (
+				134D7890F60AFE0E91919BBE /* Sources */,
+				19513A0AB0FE4AD128AFC919 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C7CF7A937EB4FE8E229D7FF9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				337DCF7A02DC179A2C0E490E /* MainContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8AD1727551D72414BADDD866 /* ScreenRedactorPro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9CD0EEAC71FD02B4C0CC9D11 /* Build configuration list for PBXNativeTarget "ScreenRedactorPro" */;
+			buildPhases = (
+				441CBEC20A41349589E23AE9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScreenRedactorPro;
+			packageProductDependencies = (
+			);
+			productName = ScreenRedactorPro;
+			productReference = 5942572BC89C4CBBAF1D03AB /* ScreenRedactorPro.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4AD450EC65E284B4395F2D29 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = A4E6F6AFCB7F2A790A700B1B /* Build configuration list for PBXProject "ScreenRedactorPro" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A1E50F0F80CE13503A30A504;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8AD1727551D72414BADDD866 /* ScreenRedactorPro */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		441CBEC20A41349589E23AE9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F92861D05059685107B40D7C /* AccessibilityPermissionManager.swift in Sources */,
+				5EE8E47DD97893B8FC29FC8C /* AppDelegate.swift in Sources */,
+				53B081B84E9C7E14F5DAAFEA /* AppRelauncher.swift in Sources */,
+				7A53D184D71BAF7C1770512F /* BrowserTab.swift in Sources */,
+				6EBA648AE7E76B256E1FEC66 /* FaviconManager.swift in Sources */,
+				75F84EF5A3C92CD99312D041 /* MainContentView.swift in Sources */,
+				2E74FAF08C75C6DF22F5D51D /* MenuBarManager.swift in Sources */,
+				5EBBB9383701C834CA763A0A /* ScreenRecordingPermissionManager.swift in Sources */,
+				87ED3AE48C558587CC4FED7D /* TrackedWindow.swift in Sources */,
+				8C034362CB58F5534B390EE5 /* WindowManager.swift in Sources */,
+				C4F882D68AC27E0BCCCF63A1 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6BBD6FDB828A12ADDC310C6E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 202602110215;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = Sources/ScreenRedactorPro/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 0.1.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.onlyshow.screenredactorpro;
+				PRODUCT_NAME = ScreenRedactorPro;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		8033308A691897BF83A8D4AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Sources/ScreenRedactorPro/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.onlyshow.screenredactorpro;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		82612602F5C8531A33BE01BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 202602110215;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = Sources/ScreenRedactorPro/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 0.1.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.onlyshow.screenredactorpro;
+				PRODUCT_NAME = ScreenRedactorPro;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		ADA2979673B479A826D1D3C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Sources/ScreenRedactorPro/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.onlyshow.screenredactorpro;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9CD0EEAC71FD02B4C0CC9D11 /* Build configuration list for PBXNativeTarget "ScreenRedactorPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADA2979673B479A826D1D3C6 /* Debug */,
+				8033308A691897BF83A8D4AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A4E6F6AFCB7F2A790A700B1B /* Build configuration list for PBXProject "ScreenRedactorPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				82612602F5C8531A33BE01BC /* Debug */,
+				6BBD6FDB828A12ADDC310C6E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4AD450EC65E284B4395F2D29 /* Project object */;
+}
